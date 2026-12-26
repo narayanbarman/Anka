@@ -1,0 +1,6 @@
+{
+  "name": "GanitSathi",
+  "description": "Bilingual (English & Bengali) competitive exam mathematics mastery platform for WBP, Kolkata Police, Railway, SSC, Bank, and WBCS aspirants with 24 chapters, 50 levels each, automatic daily challenges, mock tests, formulas, and mistake tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
