@@ -238,7 +238,7 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
             <span>GanitSathi · Bilingual Math Mastery for WBP, KP, Rail, SSC, Bank & WBCS</span>
             <a
-              href="/ganitsathi-source.zip"
+              href="./ganitsathi-source.zip"
               download="ganitsathi-source.zip"
               className="inline-flex items-center gap-1.5 font-semibold text-blue-700 dark:text-blue-400 hover:underline whitespace-nowrap"
             >
