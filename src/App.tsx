@@ -1,3 +1,4 @@
+import { Download } from 'lucide-react';
 import { useCallback, useMemo, useState } from 'react';
 import { ChaptersView } from './components/ChaptersView';
 import { DailyChallengeView } from './components/DailyChallengeView';
@@ -147,7 +148,7 @@ export default function App() {
 
       <main
         className={`flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 ${
-          hideMobileNav ? 'pb-10' : 'pb-24 md:pb-12'
+          hideMobileNav ? 'pb-10' : 'pb-8 md:pb-12'
         }`}
       >
         {view === 'home' && (
@@ -233,10 +234,17 @@ export default function App() {
       </main>
 
       {!hideMobileNav && (
-        <footer className="hidden md:block border-t border-slate-200/80 dark:border-slate-800/80 py-6">
-          <div className="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+        <footer className="border-t border-slate-200/80 dark:border-slate-800/80 pt-5 pb-24 md:py-6">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
             <span>GanitSathi · Bilingual Math Mastery for WBP, KP, Rail, SSC, Bank & WBCS</span>
-            <span>All progress saved on your device · Practice daily to build your streak</span>
+            <a
+              href="/ganitsathi-source.zip"
+              download="ganitsathi-source.zip"
+              className="inline-flex items-center gap-1.5 font-semibold text-blue-700 dark:text-blue-400 hover:underline whitespace-nowrap"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>Download Source ZIP</span>
+            </a>
           </div>
         </footer>
       )}
